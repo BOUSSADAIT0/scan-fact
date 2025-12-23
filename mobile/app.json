@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Scanner Bons de Commande",
+    "slug": "scann-docs",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#2196F3"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Cette application a besoin d'accéder à la caméra pour scanner les bons de commande.",
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "bundleIdentifier": "com.scanndocs.app"
+    },
+    "android": {
+      "package": "com.scanndocs.app",
+      "permissions": [
+        "CAMERA",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#2196F3"
+      }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "L'application a besoin d'accéder à votre caméra pour scanner les documents."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5b4b6774-4f12-43a9-8949-40e3a1d99276"
+      }
+    }
+  }
+}
